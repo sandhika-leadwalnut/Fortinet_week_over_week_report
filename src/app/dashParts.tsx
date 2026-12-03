@@ -1,7 +1,7 @@
 import { Home, ArrowRight, AlertTriangle, TrendingUp, TrendingDown, Info, CheckCircle2, Sparkles } from 'lucide-react';
 import type { ReactNode } from 'react';
 
-export const CURRENT_WEEK = 'Wk48';
+export const CURRENT_WEEK = 'Wk49';
 
 export type InsightTone = 'green' | 'red' | 'amber' | 'blue';
 export type InsightItem = { tone: InsightTone; title: string; body: ReactNode; icon?: 'warn' | 'up' | 'down' | 'info' | 'ok' };
@@ -72,12 +72,11 @@ const GROUPS: TocGroup[] = [
     no: '03', title: 'Risk & Movement', color: '#D93025', bg: 'rgba(217,48,37,.14)',
     items: [
       { label: 'Top Risk', note: 'Not-ranking and declining priorities', tab: 'risk' },
-      { label: 'Gain & Loss', note: 'Top gaining URLs and keywords', tab: 'gainloss' },
     ],
   },
   {
     no: '04', title: 'By Category', color: '#7C3AED', bg: 'rgba(124,58,237,.14)', wide: true,
-    items: ['NGFW', 'SD-WAN', 'NAC', 'Zero Trust', 'Top Opportunities', 'AI Cybersecurity', 'OT Security', 'Quantum Security', 'SASE'].map(c => ({ label: c, tab: 'categories', cat: c })),
+    items: ['NGFW', 'SD-WAN', 'NAC', 'Zero Trust', 'Top Opportunities', 'AI Cybersecurity', 'OT Security', 'Quantum Security', 'SASE', 'Cloud Security', 'SecOps'].map(c => ({ label: c, tab: 'categories', cat: c })),
   },
 ];
 
@@ -89,7 +88,7 @@ export function HomePage({ onOpen }: { onOpen: (tab: string, cat?: string) => vo
         <div className="fn-toc-rule" />
         <p>Weekly SEO Performance · Select any section to open its slide</p>
         <div className="fn-toc-chips">
-          <span>660 Keywords</span><span>9 Categories</span><span>48 Weeks</span><span className="hot">{CURRENT_WEEK} · Nov 25, 2026</span>
+          <span>932 Keywords</span><span>11 Categories</span><span>49 Weeks</span><span className="hot">{CURRENT_WEEK} · Dec 02, 2026</span>
         </div>
       </div>
       <div className="fn-toc-grid">

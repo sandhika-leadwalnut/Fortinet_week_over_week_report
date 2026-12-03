@@ -1,0 +1,11 @@
+{
+  "title": "Fortinet — SEO Position Intelligence Dashboard",
+  "description": "Easily convert HTML content into a visually accurate representation, ideal for developers and designers seeking precise previews for web projects.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
