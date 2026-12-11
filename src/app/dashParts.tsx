@@ -1,7 +1,7 @@
 import { Home, ArrowRight, AlertTriangle, TrendingUp, TrendingDown, Info, CheckCircle2, Sparkles } from 'lucide-react';
 import type { ReactNode } from 'react';
 
-export const CURRENT_WEEK = 'Wk49';
+export const CURRENT_WEEK = 'Wk50';
 
 export type InsightTone = 'green' | 'red' | 'amber' | 'blue';
 export type InsightItem = { tone: InsightTone; title: string; body: ReactNode; icon?: 'warn' | 'up' | 'down' | 'info' | 'ok' };
@@ -88,7 +88,7 @@ export function HomePage({ onOpen }: { onOpen: (tab: string, cat?: string) => vo
         <div className="fn-toc-rule" />
         <p>Weekly SEO Performance · Select any section to open its slide</p>
         <div className="fn-toc-chips">
-          <span>932 Keywords</span><span>11 Categories</span><span>49 Weeks</span><span className="hot">{CURRENT_WEEK} · Dec 02, 2026</span>
+          <span>932 Keywords</span><span>11 Categories</span><span>50 Weeks</span><span className="hot">{CURRENT_WEEK} · Dec 09, 2026</span>
         </div>
       </div>
       <div className="fn-toc-grid">
