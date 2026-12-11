@@ -9,7 +9,7 @@ import '../styles/fortinet.css';
 import { KeyInsights, TabHead, HomePage, type InsightItem } from './dashParts';
 import NRModal from './NRModal';
 import { ImageWithFallback } from './components/figma/ImageWithFallback';
-import { fortinetLogoSrc as logoImg } from './fortinetLogoData';
+import { fortinetLogoSrc as fortinetLogo } from './fortinetLogoData';
 
 Chart.register(
   LineController, BarController, DoughnutController,
