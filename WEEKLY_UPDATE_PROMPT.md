@@ -372,6 +372,10 @@ Totals row when prev_total = 0:  same rule
 - No new keywords added to KWH_DATA unless explicitly requested
 - No keywords removed from any array unless they are confirmed absent from the CSV — **exception:** duplicate keywords in the By Category lists and the Position Overview view lists (Rank 11–100, Not Ranking, AIO) are always removed (see Steps 4 and 6)
 - Category card order in Position Overview is the one allowed ordering change: sort by status (Step 6.6)
+- **Logo import (line 12 of `src/app/App.tsx`) must stay exactly as:** `import { fortinetLogoSrc as fortinetLogo } from './fortinetLogoData';`
+  - Never import the logo from `src/imports/` (the WhatsApp `.jpeg` or any `.png`/`.jpg`). Images there are stored as Git LFS pointers, so the logo goes blank on the deployed site.
+  - Never rename `fortinetLogo` on one line only. The header uses it (`<ImageWithFallback src={fortinetLogo} ... />`), and a mismatched name blanks the whole deployed page.
+  - Edit `App.tsx` in place starting from the current file. Do not rebuild it from an older copy, which brings the old image import back.
 
 ---
 
