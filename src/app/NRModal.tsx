@@ -90,10 +90,10 @@ export default function NRModal({ onClose }: { onClose: () => void }) {
   const still = NR_WEEKLY.filter(r => P(r) == null && L(r) == null).sort(bySv);
 
   const cards = [
-    { label: 'Not Ranking · Last Week', val: lastWk.length, sub: 'Wk49 · Dec 02', bg: 'linear-gradient(135deg,#475569,#1E293B)' },
+    { label: 'Not Ranking · Last Week', val: lastWk.length, sub: 'Wk49 · Dec 09', bg: 'linear-gradient(135deg,#475569,#1E293B)' },
     { label: 'Now Ranking · Recovered', val: recovered.length, sub: 'back on the SERP this week', bg: 'linear-gradient(135deg,#10B981,#047857)' },
     { label: 'Newly Not Ranking', val: newly.length, sub: 'dropped out this week', bg: 'linear-gradient(135deg,#F43F5E,#B91C1C)' },
-    { label: 'Not Ranking · This Week', val: current.length, sub: 'Wk50 · Dec 09', bg: 'linear-gradient(135deg,#FB923C,#C2410C)' },
+    { label: 'Not Ranking · This Week', val: current.length, sub: 'Wk50 · Dec 16', bg: 'linear-gradient(135deg,#FB923C,#C2410C)' },
   ];
 
   const section = (title: string, rows: NRWeekly[], mode: 'recovered' | 'newly' | 'still', color: string) => (
@@ -154,7 +154,7 @@ export default function NRModal({ onClose }: { onClose: () => void }) {
         </div>
 
         <div style={{ padding: '10px 20px', borderTop: '1px solid var(--border)', flexShrink: 0, display: 'flex', justifyContent: 'space-between' }}>
-          <span style={{ fontSize: 10, color: 'var(--text3)', fontFamily: mono }}>Trendline = 50 weeks, Dec 31 → Dec 09 · line scaled to each keyword's own rank range</span>
+          <span style={{ fontSize: 10, color: 'var(--text3)', fontFamily: mono }}>Trendline = 50 weeks, Dec 31 → Dec 16 · line scaled to each keyword's own rank range</span>
           <span style={{ fontSize: 10, color: 'var(--text3)', fontFamily: mono }}>Click outside to close</span>
         </div>
       </div>
